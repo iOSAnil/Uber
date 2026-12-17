@@ -1,0 +1,7 @@
+strawberry-graphql[fastapi]==0.283.3
+uvicorn[standard]==0.39.0
+
+# dev
+pytest==8.4.2
+pytest-asyncio==1.2.0
+httpx==0.28.1

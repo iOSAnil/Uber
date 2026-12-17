@@ -1,0 +1,13 @@
+# Python
+backend/.venv/
+__pycache__/
+.pytest_cache/
+
+# Xcode / SwiftPM
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.swiftpm/
+
+.DS_Store
